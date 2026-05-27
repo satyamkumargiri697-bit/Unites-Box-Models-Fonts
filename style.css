@@ -1,0 +1,40 @@
+
+.box{
+
+    width: 1200px;
+
+    height: 1000px;
+
+    border: 2px solid black;
+
+    margin: auto;
+
+    margin-bottom: 50px;
+}
+
+.box img{
+
+    width: 100%;
+
+    height: 100%;
+
+}
+
+.button-box{
+
+    width: 100%;
+
+    height: 60px;
+
+    background: linear-gradient(to right, purple, blue);
+
+    color: white;
+
+    text-align: center;
+
+    line-height: 60px;
+
+    font-size: 25px;
+
+    font-weight: bold;
+}
